@@ -1,0 +1,13 @@
+[project]
+name = "tempmonapp2"
+version = "0.1.0"
+description = "Temperature Monitoring Application with QtPy Framework"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "qtpy>=2.4.0",
+    "PyQt5>=5.15.0",
+    "matplotlib>=3.10.7",
+    "pyserial>=3.5",
+    "numpy>=1.24.0",
+]
